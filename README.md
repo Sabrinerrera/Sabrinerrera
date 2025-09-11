@@ -1,12 +1,6 @@
 [![profile-background.png](https://i.postimg.cc/5yzcCy2w/profile-background.png)](https://postimg.cc/9wcN3WTM)
 
 <div align=center>
-  <p align="center">
-  <img src="https://github.com/matyo91/matyo91/raw/main/assets/github.gif" alt="Hola, soy Javier 👋 Y yo soy 🚀 super superrrrrr 🚀 super ❤ GAY ❤">
-  </p>
-</div>
-
-<div align=center>
   <a href="https://www.linkedin.com/in/sabrina-herrera-sabrinerrera/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://discordapp.com/users/884475200807256065"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://www.instagram.com/sabrinerrera/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" /></a>
@@ -23,11 +17,6 @@
 <h2> About Me <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50" /></h2>
 <img align="right" width=200px height=211px alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 <ul>
-  <li>🐈‍⬛ I’m currently learning... </li>
-  <ul>
-    <li> Java. </li>
-    <li> RISC-V. </li>
-  </ul>
   <li>🎯 I’m looking forward to collaborate on open source projects. </li>
   <li>🖤 If you need help with something, I’ll be glad to help.</li>
   <li>📮 Open to job offers.</li>
