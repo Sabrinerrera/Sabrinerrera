@@ -22,8 +22,8 @@
   <li>📮 Open to job offers.</li>
 </ul>
 
-<h2> Technology Stack <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="70" /></h2>
-<h2> hey <img src="https://camo.githubusercontent.com/e7ae6aeae08b584ce56cd85e89dc9edbd700924e1da6b935e8a6ddae8e75241a/68747470733a2f2f656d6f6a69732e736c61636b6d6f6a69732e636f6d2f656d6f6a69732f696d616765732f313632313032343339342f33393039322f6361742d726f6c6c2e6769663f31363231303234333934 " width="70"/></h2>
+<h2> Technology Stack <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="70" /></h2>
+<img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="70" />
 <div align=center>
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /></a>
   <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" /></a>
