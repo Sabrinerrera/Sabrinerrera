@@ -22,7 +22,7 @@
   <li>📮 Open to job offers.</li>
 </ul>
 
-<h2> Technology Stack <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="31" /></h2>
+<h2> Technology Stack <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="30" /></h2>
 <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="70" />
 <div align=center>
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /></a>
