@@ -15,7 +15,6 @@
   </em> 
   
 <h2> About Me <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50" /></h2>
-<h2> Hola <img src="https://goo.su/sHdiqJN" width="50" /></h2>
 <img align="right" width=200px height=211px alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 <ul>
   <li>🎯 I’m looking forward to collaborate on open source projects. </li>
