@@ -8,17 +8,21 @@
 
 <br>
 <p align="center">
-  <em>
-    **Sabrina Herrera** | Estudiante de Ciencias de la Computación en la Universidad Central de Venezuela (UCV).
-    Desarrolladora en formación con enfoque autodidacta y experiencia práctica en el diseño de bases de datos relacionales, programación concurrente, desarrollo web *front-end* y resolución de problemas algorítmicos bajo distintos paradigmas (imperativo, funcional y lógico). Con interés en seguir profundizando en el análisis de datos y el desarrollo de sistemas inteligentes. 
-  </em> 
+  <strong>Sabrina Herrera</strong> | Estudiante de Ciencias de la Computación en la Universidad Central de Venezuela (UCV).
+</p>
+
+<p align="center">
+  Desarrolladora en formación con enfoque autodidacta y experiencia práctica en el diseño de bases de datos relacionales, programación concurrente, desarrollo web <em>front-end</em> y resolución de problemas algorítmicos bajo distintos paradigmas (imperativo, funcional y lógico). Con interés en seguir profundizando en el análisis de datos y el desarrollo de sistemas inteligentes.
+</p>
+
+<hr>
   
 <h2> About Me  <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50" /></h2>
 <img align="right" width=200px height=211px alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 <ul>
-* **Colaboración:** Interesada en participar y aportar en proyectos de código abierto (*open source*).
-* **Comunidad:** Dispuesta a colaborar en iniciativas técnicas y apoyar en la resolución de problemas de desarrollo.
-* **Oportunidades:** Abierta a ofertas laborales, pasantías y proyectos de desarrollo de software.
+  <li><strong>Colaboración:</strong> Interesada en participar y aportar en proyectos de código abierto (<em>open source</em>).</li>
+  <li><strong>Comunidad:</strong> Dispuesta a colaborar en iniciativas técnicas y apoyar en la resolución de problemas de desarrollo.</li>
+  <li><strong>Oportunidades:</strong> Abierta a ofertas laborales, pasantías y proyectos de desarrollo de software.</li>
 </ul>
 
 <h2> Technology Stack  <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="30" /></h2>
