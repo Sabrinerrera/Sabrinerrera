@@ -28,8 +28,3 @@
   <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" /></a>
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" /></a>
 </div>
-
-<h2> GitHub Stats  <img src="https://media.giphy.com/media/8UHRm5oY4k4FDxq5QG/giphy.gif" width="30px" alt="GitHub-Status"/></h2>
-
-![Sabrina's github stats](https://github-readme-stats.vercel.app/api?username=Sabrinerrera&show_icons=true&theme=radical)
-<p><img align="right" src="https://github-readme-streak-stats.herokuapp.com/?user=Sabrinerrera&theme=radical" alt="More Sabrina Stats" /></p>
