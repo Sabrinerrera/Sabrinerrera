@@ -25,20 +25,3 @@
   <li><strong>Comunidad:</strong> Dispuesta a colaborar en iniciativas técnicas y apoyar en la resolución de problemas de desarrollo.</li>
   <li><strong>Oportunidades:</strong> Abierta a ofertas laborales, pasantías y proyectos de desarrollo de software.</li>
 </ul>
-
-<br>
-
-<h2>Technology Stack <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="30" /></h2>
-<div align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://shields.io" alt="C++" />
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <!-- Duplica una línea aquí para Java, Haskell, JavaScript y SQL usando la tabla -->
-</div>
-
-<p align="center"><strong>En formación:</strong></p>
-<div align="center">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-</div>
