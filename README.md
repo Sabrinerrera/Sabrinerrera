@@ -19,7 +19,6 @@
 <br>
 
 <h1>INTERESES <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50" /></h1>
-<img align="right" width="200px" height="211px" alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 <ul>
   <li><strong>Colaboración:</strong> interesada en participar y aportar en proyectos de código abierto (<em>open source</em>).</li>
   <li><strong>Comunidad:</strong> dispuesta a colaborar en iniciativas técnicas y apoyar en la resolución de problemas de desarrollo.</li>
