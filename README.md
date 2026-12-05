@@ -30,13 +30,13 @@
 
 <h2>Technology Stack <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="30" /></h2>
 <div align="center">
-  <img src="https://shields.io" alt="Python" />
+  <img src="[https://shields.io](https://www.python.org/community/logos/)" alt="Python" />
   <img src="https://shields.io" alt="Java" />
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://shields.io" alt="C++" />
   <img src="https://shields.io" alt="Haskell" />
   <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
   <img src="https://shields.io" alt="SQL" />
   <img src="https://shields.io" alt="PostgreSQL" />
 </div>
@@ -45,4 +45,5 @@
 <div align="center">
   <img src="https://shields.io" alt="Angular" />
 </div>
+
 
