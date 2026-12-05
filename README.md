@@ -9,17 +9,16 @@
 <br>
 <p align="center">
   <em>
-    Hello, I am Sabrina Herrera, a <b>junior</b> who be currently studying Computer Science at the <a href="http://www.ucv.ve/"> <b>Central University of Venezuela</b></a>. <br>
-    <b>A passionate self-learner</b> <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="22px">, who is <b>obsessed</b>
-    with <b>Machine Learning</b> and <b>Computer Graphics</b> <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="22px">; <br> discovering patterns, visualizing wonders. 
+    **Sabrina Herrera** | Estudiante de Ciencias de la Computación en la Universidad Central de Venezuela (UCV).
+    Desarrolladora en formación con enfoque autodidacta y experiencia práctica en el diseño de bases de datos relacionales, programación concurrente, desarrollo web *front-end* y resolución de problemas algorítmicos bajo distintos paradigmas (imperativo, funcional y lógico). Con interés en seguir profundizando en el análisis de datos y el desarrollo de sistemas inteligentes. 
   </em> 
   
 <h2> About Me  <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50" /></h2>
 <img align="right" width=200px height=211px alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
 <ul>
-  <li>🎯 I’m looking forward to collaborate on open source projects. </li>
-  <li>🖤 If you need help with something, I’ll be glad to help.</li>
-  <li>📮 Open to job offers.</li>
+* **Colaboración:** Interesada en participar y aportar en proyectos de código abierto (*open source*).
+* **Comunidad:** Dispuesta a colaborar en iniciativas técnicas y apoyar en la resolución de problemas de desarrollo.
+* **Oportunidades:** Abierta a ofertas laborales, pasantías y proyectos de desarrollo de software.
 </ul>
 
 <h2> Technology Stack  <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="30" /></h2>
