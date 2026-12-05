@@ -30,7 +30,7 @@
 
 <h2>Technology Stack <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="30" /></h2>
 <div align="center">
-  <img src="[https://shields.io](https://www.python.org/community/logos/)" alt="Python" />
+  <img src="https://shields.io" alt="python" />
   <img src="https://shields.io" alt="Java" />
   <img src="https://shields.io" alt="C++" />
   <img src="https://shields.io" alt="Haskell" />
